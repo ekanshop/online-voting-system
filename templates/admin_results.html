@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Results - VoteEase Admin</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="admin-layout">
+
+    [[ADMIN_SIDEBAR]]
+
+    <main class="admin-main">
+      <h1 class="page-title">Election Results</h1>
+
+      <!-- method="get" puts the chosen election in the URL: /admin/results?election_id=1 -->
+      <form class="select-form" method="get" action="/admin/results">
+        <label for="election_id">Choose an election</label>
+        <select id="election_id" name="election_id">
+          [[ELECTION_OPTIONS]]
+        </select>
+        <button class="btn btn-primary" type="submit">Show Results</button>
+      </form>
+
+      <div class="card results-card">
+        [[RESULTS_HTML]]
+      </div>
+    </main>
+
+  </div>
+</body>
+</html>

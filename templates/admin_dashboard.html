@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - VoteEase</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="admin-layout">
+
+    [[ADMIN_SIDEBAR]]
+
+    <main class="admin-main">
+      <h1 class="page-title">Dashboard</h1>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-number">[[TOTAL_VOTERS]]</span>
+          <span class="stat-label">Total Voters</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">[[TOTAL_ELECTIONS]]</span>
+          <span class="stat-label">Total Elections</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">[[TOTAL_CANDIDATES]]</span>
+          <span class="stat-label">Total Candidates</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">[[TOTAL_VOTES]]</span>
+          <span class="stat-label">Total Votes</span>
+        </div>
+      </div>
+
+      <div class="cards-grid">
+        <div class="card">
+          <h3>Election Management</h3>
+          <p class="muted">Create a new election for voters.</p>
+          <a class="btn btn-primary" href="/admin/elections/add">Create Election</a>
+        </div>
+        <div class="card">
+          <h3>Candidate Management</h3>
+          <p class="muted">Add candidates to an election.</p>
+          <a class="btn btn-primary" href="/admin/candidates/add">Add Candidate</a>
+        </div>
+        <div class="card">
+          <h3>Results</h3>
+          <p class="muted">See the vote count of every candidate.</p>
+          <a class="btn btn-primary" href="/admin/results">View Results</a>
+        </div>
+      </div>
+    </main>
+
+  </div>
+</body>
+</html>

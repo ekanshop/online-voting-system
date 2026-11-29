@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voter Dashboard - VoteEase</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+  [[VOTER_NAV]]
+
+  <main class="container">
+    <h1 class="page-title">Welcome, [[VOTER_NAME]]</h1>
+    <p class="muted">Here you can see the elections you can take part in.</p>
+
+    <h2 id="elections">Available Elections</h2>
+    <div class="cards-grid">
+      [[ELECTION_CARDS]]
+    </div>
+  </main>
+
+</body>
+</html>

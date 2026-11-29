@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login - VoteEase</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="auth-page auth-admin">
+
+  <div class="form-box">
+    <a class="brand brand-dark" href="/">VoteEase</a>
+    <h2>Administrator Login</h2>
+    <p class="muted">Only the election administrator can log in here.</p>
+
+    [[MESSAGE]]
+
+    <form method="post" action="/admin/login">
+      <label for="username">Username</label>
+      <input type="text" id="username" name="username" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" required>
+
+      <button class="btn btn-primary btn-full" type="submit">Login</button>
+    </form>
+
+    <p class="form-footer"><a href="/">&larr; Back to Home</a></p>
+  </div>
+
+</body>
+</html>

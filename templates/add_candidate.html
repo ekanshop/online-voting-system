@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Candidate - VoteEase Admin</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="admin-layout">
+
+    [[ADMIN_SIDEBAR]]
+
+    <main class="admin-main">
+      <h1 class="page-title">Add Candidate</h1>
+
+      <div class="card form-card">
+        [[MESSAGE]]
+
+        <form method="post" action="/admin/candidates/add">
+          <label for="name">Candidate Name</label>
+          <input type="text" id="name" name="name" value="[[NAME]]" required>
+
+          <label for="party">Party / Organization</label>
+          <input type="text" id="party" name="party" value="[[PARTY]]">
+
+          <label for="description">Description</label>
+          <textarea id="description" name="description" rows="3">[[DESCRIPTION]]</textarea>
+
+          <label for="election_id">Election</label>
+          <select id="election_id" name="election_id" required>
+            [[ELECTION_OPTIONS]]
+          </select>
+
+          <button class="btn btn-primary" type="submit">Add Candidate</button>
+        </form>
+      </div>
+    </main>
+
+  </div>
+</body>
+</html>

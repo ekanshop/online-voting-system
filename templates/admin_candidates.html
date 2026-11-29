@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Candidates - VoteEase Admin</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="admin-layout">
+
+    [[ADMIN_SIDEBAR]]
+
+    <main class="admin-main">
+      <div class="page-header">
+        <h1 class="page-title">Candidates</h1>
+        <a class="btn btn-primary" href="/admin/candidates/add">Add Candidate</a>
+      </div>
+
+      [[MESSAGE]]
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Candidate Name</th>
+              <th>Party</th>
+              <th>Election</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            [[CANDIDATE_ROWS]]
+          </tbody>
+        </table>
+      </div>
+    </main>
+
+  </div>
+</body>
+</html>

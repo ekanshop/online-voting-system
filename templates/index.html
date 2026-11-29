@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VoteEase - Your Vote. Your Voice.</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a class="brand" href="/">VoteEase</a>
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="/#about">About</a>
+      <a href="/voter/login">Voter Login</a>
+      <a href="/admin/login">Admin Login</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <h1>Your Vote. Your Voice.</h1>
+    <p>An easy and secure online voting platform.</p>
+    <div class="hero-buttons">
+      <a class="btn btn-white" href="/voter/login">Voter Login</a>
+      <a class="btn btn-outline-white" href="/register">Create Voter Account</a>
+      <a class="btn btn-outline-white" href="/admin/login">Administrator Login</a>
+    </div>
+  </header>
+
+  <section class="container">
+    <div class="features">
+      <div class="card feature">
+        <div class="feature-icon">&#10003;</div>
+        <h3>Easy Voting</h3>
+        <p>Create an account, pick an election and vote in just a few clicks.</p>
+      </div>
+      <div class="card feature">
+        <div class="feature-icon">&#10003;</div>
+        <h3>One Person, One Vote</h3>
+        <p>The system makes sure every voter can vote only once in each election.</p>
+      </div>
+      <div class="card feature">
+        <div class="feature-icon">&#10003;</div>
+        <h3>Simple &amp; Secure</h3>
+        <p>Passwords are hashed and the administrator never sees who you voted for.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" id="about">
+    <div class="card about-box">
+      <h2>About VoteEase</h2>
+      <p>
+        VoteEase is a simple online voting system built as a college project using
+        Python, FastAPI, SQLite, HTML and CSS. Voters can register, log in, view
+        the candidates of an election and cast a single vote. The administrator
+        can create elections, manage candidates and see the final results.
+      </p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 VoteEase &middot; Your Vote. Your Voice.</p>
+  </footer>
+
+</body>
+</html>
